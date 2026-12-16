@@ -22,7 +22,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         let image = NSImage(systemSymbolName: "headphones", accessibilityDescription: "AirSwitch")
         image?.isTemplate = true
         item.button?.image = image
-        item.button?.appearsDisabled = !(switcher.enabled && switcher.state == .connected)
+        item.button?.appearsDisabled = switcher.state != .connected
         item.button?.toolTip = "AirSwitch: \(switcher.state.rawValue)"
     }
 

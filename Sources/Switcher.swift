@@ -26,8 +26,9 @@ final class Switcher: NSObject {
     private var quietUntil = Date.distantPast
     private var waiters: [(Bool) -> Void] = []
 
+    /// Off by default: a headset in use by the iPhone does not answer, so this only helps when it is free.
     var enabled: Bool {
-        get { UserDefaults.standard.object(forKey: "enabled") as? Bool ?? true }
+        get { UserDefaults.standard.bool(forKey: "enabled") }
         set { UserDefaults.standard.set(newValue, forKey: "enabled"); onChange?() }
     }
 

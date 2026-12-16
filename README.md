@@ -13,8 +13,9 @@ is two shortcuts, and they reach the Mac through Universal Clipboard.
 
 - **To Mac**: a shortcut that moves the headphones from the iPhone to the Mac.
 - **To iPhone**: a shortcut that moves them back.
-- **Connect when this Mac plays audio**: if the headphones are free, the Mac connects to them when an
-  app plays audio for more than a second. You can turn this off in the menu.
+- **Connect when this Mac plays audio** (optional, off by default): if the headphones are free, the Mac
+  connects to them when an app plays audio for more than a second. It cannot take them while the
+  iPhone is using them; use **To Mac** for that. Turn it on in the menu.
 
 A switch takes roughly 10 to 20 seconds. It is not instant like Apple's own switching.
 
